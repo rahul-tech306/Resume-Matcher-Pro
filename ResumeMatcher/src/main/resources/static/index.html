@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Resume Matcher Pro</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1 class="page-heading">Resume Matcher Pro</h1>
+
+<div class="container">
+
+    <h2>Job Description</h2>
+    <textarea id="jobDesc" placeholder="Paste job description here..."></textarea>
+
+    <h2>Upload Resumes</h2>
+    <input type="file" id="resume" multiple>
+
+    <button onclick="findMatches()">🔍 FIND MATCHES</button>
+
+    <div id="result" class="results"></div>
+
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
